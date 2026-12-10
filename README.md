@@ -101,3 +101,12 @@ gravafone-pacote/
 - **Avise os participantes** e grave só com o consentimento deles.
 - Não grave reuniões sob NDA ou com dados sensíveis se a política da empresa não permitir.
 - A ata é feita pelo Claude a partir da transcrição. Revise antes de compartilhar.
+
+## Licença e autoria
+
+Criado por **Renata Rotta Lopes**. Distribuído sob a [PolyForm Noncommercial 1.0.0](LICENSE):
+
+- **Permitido:** usar, estudar e adaptar para fins pessoais, de estudo, pesquisa ou em organizações sem fins lucrativos, mantendo este aviso de autoria.
+- **Não permitido sem autorização:** uso comercial, como vender, incluir em produto ou serviço pago, ou usar dentro de empresa com fins lucrativos.
+
+Para uso comercial, fale comigo pelo GitHub.
