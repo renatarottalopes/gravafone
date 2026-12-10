@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+.estado/
+gravafone/scripts/gravador
+*.m4a
+*.aiff
